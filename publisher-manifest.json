@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f66c3b4c4203dd6a71d90544",
+  "owner": "xkrdrqttsd",
+  "repo": "page-20ff555bec970a727672379c",
+  "title": "blenet",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "20ff555bec970a727672379c",
+      "a": "blenet",
+      "b": "2027最新官网",
+      "entity": "blenet",
+      "brand": "blenet",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "15267966d27e6b07b45d7ae1383f6f2d2b1979f78fb52a6b66b57231ef22aef7",
+      "content": {
+        "primary_entity": "blenet",
+        "keyword1": "blenet",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型挑选客户端，完成订阅导入即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "开始配置 blenet",
+          "AI_DESCRIPTION": "，面向需要稳定跨境网络的用户，提供多档套餐与多平台客户端接入。基础版适合个人日常浏览，旗舰版面向流媒体与游戏场景，团队版满足多设备协作需求。按设备选择客户端，导入订阅即可使用，套餐可按月或按年付费，按年付更省费用。",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度说明选择方式。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "手机、电脑或路由器各有对应客户端，按设备类型选用，再将订阅链接导入客户端即可。",
+          "AI_FEATURE_TEXT_3": "月付灵活，按年付基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备选客户端",
+          "AI_FEATURE_TITLE_3": "按周期定付费",
+          "AI_GUIDE_INTRO": "三步完成从选择到使用的流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "blenet 提供基础版、旗舰版与团队版三档套餐，覆盖个人浏览、流媒体与游戏加速以及多设备团队协作场景。按设备类型选择客户端，导入订阅后即可开始使用，月付与年付两种周期可选。",
+          "AI_HERO_SUBTITLE": "多档套餐，多端接入",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "年付价格更省，长期使用划算",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按年付分别 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量与同时在线设备数，在基础版、旗舰版和团队版之间选择。",
+          "AI_STEP_TEXT_2": "确认所用设备类型和系统版本，对照客户端选择适合的接入方式。",
+          "AI_STEP_TEXT_3": "购买后在客户端导入订阅链接，按客户端文档完成节点配置并启用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "blenet 多档套餐",
+          "AI_FAQ_ANSWER_1": "基础版适合一到两人日常浏览与基础流媒体，每月 100GB 流量与 3 台设备可覆盖手机加电脑的轻量使用。",
+          "AI_FAQ_ANSWER_2": "旗舰版支持 5 台设备，含 IPLC 线路优化，适合多设备常在线、对延迟敏感的游戏和视频用户。",
+          "AI_FAQ_ANSWER_3": "可以。订阅链接通常在控制面板内生成，复制后按所选客户端文档粘贴导入即可，无需手动填写节点。",
+          "AI_FAQ_ANSWER_4": "月付灵活，年付更划算。基础版年付 ¥150、旗舰版年付 ¥350、团队版年付 ¥850，长期使用推荐年付。",
+          "AI_FAQ_ANSWER_5": "更换设备时先在新设备导入同一订阅并断开旧设备，设备在线数按套餐上限计算，超出需升级套餐。",
+          "AI_FAQ_INTRO": "订阅导入、设备数量与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "旗舰版的设备数够多人用吗？",
+          "AI_FAQ_QUESTION_3": "订阅链接可以自己导入客户端吗？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选更合适？",
+          "AI_FAQ_QUESTION_5": "换设备时在线数量怎么算？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--vorq2f9uf01nosd07x.org",
+    "host": "xn--vorq2f9uf01nosd07x.org"
+  },
+  "file_hashes": {
+    "index.html": "c2a73b1bc6fac2ef4f5819d34a928558261052e758af2c82e4c17051fe04cdb6",
+    "sitemap.xml": "6aaf75f7b5bca791958d8b0eaf45b65c92c53772c9fc93f8db85d1005e5c2b55",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "47902065e91a85a9c58f8468181ba5bfd2c208711eea131cee645d788e408eb8",
+    "robots.txt": "9cfa7d78cf9b7175fdca6654d474c39582714f053f258f3870b9c92ad03979ba",
+    "0eb3ed1ae458b871a64161aeeac70824.txt": "a409b602f6594152a21d281f1113548dd67ad12792c7a72016f2a895fef5368f"
+  },
+  "revision": "a98176d82f457ccd0ed1976b247c0dc2c87292fdeece596a24b18481070e7664"
+}

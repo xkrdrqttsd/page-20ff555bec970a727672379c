@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--vorq2f9uf01nosd07x.org/sitemap.xml
